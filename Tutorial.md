@@ -7,7 +7,7 @@ No more need to manually launch one analysis step after another. With `nf-ducken
 3. Initial quality control and denoising: `q2-dada2`
 4. Optional chimera filtering: `q2-vsearch`
 5. Optional closed-reference OTU clustering: `q2-vsearch`
-6. Taxonomy classification: `q2-sample-classifier`
+6. Taxonomy classification: `q2-feature-classifier`
 7. Collapse to taxon of interest: `q2-taxa`
 
 These are illustrated, with corresponding stepwise commands, [in this large flowchart](https://github.com/bokulich-lab/nf-ducken/blob/main/assets/images/coded_workflow.png).
