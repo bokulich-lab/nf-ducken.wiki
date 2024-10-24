@@ -183,7 +183,7 @@ This must be a text file with the file extension `.tsv`. If you are saving from 
 
 ## 3.3.  Modify input configuration file
 
-`[import_tutorial_params.config](https://github.com/bokulich-lab/nf-ducken/blob/main/assets/tutorial/import_tutorial/import_tutorial_params.config)` currently contains minimal runtime parameters for your execution. It works now as provided, but follow these instructions if you would like to make changes.
+[`import_tutorial_params.config`](https://github.com/bokulich-lab/nf-ducken/blob/main/assets/tutorial/import_tutorial/import_tutorial_params.config) currently contains minimal runtime parameters for your execution. It works now as provided, but follow these instructions if you would like to make changes.
 
 Required parameters:
 * `read_type`: Currently set to `"paired"`. Normally this depends on whether your FASTQs are single- or paired-end; in our case, our data are paired-end.
