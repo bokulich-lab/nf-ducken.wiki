@@ -71,8 +71,8 @@ We recommend you download the following files from the [QIIME 2 data resource ce
 
 1. Create a dedicated directory on your local computer for this tutorial. We suggest `~/Desktop/tutorial/` for simplicity.
 2. Download (or copy) the following two files:
-  * [`download_tutorial_ids.tsv`](https://github.com/bokulich-lab/nf-ducken/tutorial/download_tutorial/download_tutorial_ids.tsv): A tab-separated file (TSV) of SRA IDs for download. It currently contains three IDs for three pairs of FASTQs.
-  * [`download_tutorial_params.config`](https://github.com/bokulich-lab/nf-ducken/tutorial/download_tutorial/download_tutorial_params.config): A configuration file to pass in parameters for your `nf-ducken` run. It has already been filled in with required parameters.
+  * [`download_tutorial_ids.tsv`](https://github.com/bokulich-lab/nf-ducken/blob/main/assets/tutorial/download_tutorial/download_tutorial_ids.tsv): A tab-separated file (TSV) of SRA IDs for download. It currently contains three IDs for three pairs of FASTQs.
+  * [`download_tutorial_params.config`](https://github.com/bokulich-lab/nf-ducken/blob/main/assets/tutorial/download_tutorial/download_tutorial_params.config): A configuration file to pass in parameters for your `nf-ducken` run. It has already been filled in with required parameters.
 3. Organize your files in your local directory. We suggest a file organization akin to this:
 
 ```text
@@ -151,7 +151,7 @@ Your outputs will consist of:
 1. Create a dedicated directory on your local computer for this tutorial. We suggest `~/Desktop/tutorial/` for simplicity.
 2. Download the following two files:
   * [`import_tutorial_data.zip`](https://polybox.ethz.ch/index.php/s/uDNL1MdZ9d7lS8F/download): A zipped file containing three pairs of FASTQ files.
-  * [`import_tutorial_params.config`](https://github.com/bokulich-lab/nf-ducken/tutorial/download_tutorial/download_tutorial_params.config): A configuration file to pass in parameters for your `nf-ducken` run. It has already been filled in with required parameters.
+  * [`import_tutorial_params.config`](https://github.com/bokulich-lab/nf-ducken/blob/main/assets/tutorial/import_tutorial/import_tutorial_params.config): A configuration file to pass in parameters for your `nf-ducken` run. It has already been filled in with required parameters.
 3. Unzip the `import_tutorial_data.zip` file.
 4. Organize your files in your local directory. We suggest a file organization akin to this:
 
@@ -183,7 +183,7 @@ This must be a text file with the file extension `.tsv`. If you are saving from 
 
 ## 3.3.  Modify input configuration file
 
-`import_tutorial_params.config` currently contains minimal runtime parameters for your execution. It works now as provided, but follow these instructions if you would like to make changes.
+`[import_tutorial_params.config](https://github.com/bokulich-lab/nf-ducken/blob/main/assets/tutorial/import_tutorial/import_tutorial_params.config)` currently contains minimal runtime parameters for your execution. It works now as provided, but follow these instructions if you would like to make changes.
 
 Required parameters:
 * `read_type`: Currently set to `"paired"`. Normally this depends on whether your FASTQs are single- or paired-end; in our case, our data are paired-end.
