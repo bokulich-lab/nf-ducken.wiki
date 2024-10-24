@@ -188,7 +188,7 @@ This must be a text file with the file extension `.tsv`. If you are saving from 
 Required parameters:
 * `read_type`: Currently set to `"paired"`. Normally this depends on whether your FASTQs are single- or paired-end; in our case, our data are paired-end.
 * `pipeline_type`: Currently set to `"import"`. In the **download** tutorial you will set this to `"download"`.
-* `outdir`: Currently sThis is the name of the folder where your outputs are saved. Set to a string like `"import_tutorial_results"` for clarity.
+* `outdir`: Currently this is the name of the folder where your outputs are saved. Set to a string like `"import_tutorial_results"` for clarity.
 * `fastq_manifest`: Set to the location of your manifest file. This is how `nf-ducken` will know how to access the correct FASTQs on your local machine. If it matters to you: Absolute file paths are preferred, but relative file paths work too.
 * `otu_ref_file`: Set to the location of your reference sequences, optionally downloaded in 1.4.
 * `taxonomy_ref_file`: Set to the location of your reference taxonomy, optionally downloaded in 1.4.
